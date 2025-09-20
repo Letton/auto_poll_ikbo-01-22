@@ -1,0 +1,6 @@
+auto_vote_logger*
+.env  
+.vscode/
+__pycache__/
+.mypy_cache/
+venv/
